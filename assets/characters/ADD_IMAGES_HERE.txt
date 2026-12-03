@@ -1,0 +1,2 @@
+Add your character images here (for example character-01.png, character-02.png).
+See gallery.html and the main README for instructions.

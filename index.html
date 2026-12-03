@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HJ’s Birthday Adventure — Anywhere Door</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="door-entry-page">
+  <canvas id="door-canvas" aria-label="Nobita and Doraemon standing beside the closed Anywhere Door under twilight cherry blossoms"></canvas>
+
+  <div class="door-hud" id="door-hud">
+    <section class="door-hero-copy">
+      <div class="door-eyebrow">
+        <span class="door-rule" aria-hidden="true"></span>
+        <span>A LITTLE SURPRISE FOR HITISHA</span>
+        <span class="door-rule" aria-hidden="true"></span>
+      </div>
+      <h1 class="door-title">Your next adventure<br>starts here.</h1>
+      <p class="door-sub">A birthday surprise is waiting just beyond this door.</p>
+      <button type="button" class="door-enter-btn" id="enter-door-btn">
+        Open the Anywhere Door <span aria-hidden="true">→</span>
+      </button>
+    </section>
+
+    <div class="door-music-wrap">
+      <button class="door-music-pill" id="music-toggle" type="button" aria-label="Play or pause birthday music" aria-pressed="false">
+        <span class="music-note" aria-hidden="true">♫</span>
+        <span class="music-label">Music</span>
+        <span class="music-switch" aria-hidden="true"><span class="music-knob"></span></span>
+      </button>
+      <audio id="birthday-audio" loop preload="none" src="assets/birthday-music.mp3"></audio>
+      <span id="music-status" class="door-music-status" aria-live="polite"></span>
+    </div>
+  </div>
+
+  <div class="portal-warp-flash" id="portal-warp-flash" aria-hidden="true"></div>
+
+  <video id="portal-video" src="assets/landing/portal-video.mp4" preload="auto" muted playsinline style="display:none"></video>
+
+  <div class="door-fallback" id="door-fallback">
+    <div class="lock-card">
+      <div class="eyebrow" style="color:#f4d99a">A little surprise for Hitisha</div>
+      <h1>Your next adventure starts here.</h1>
+      <p>A birthday surprise is waiting just beyond this door.</p>
+      <a class="btn" href="gate.html">Open the Anywhere Door →</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script type="module" src="assets/door-3d.bundle.js"></script>
+</body>
+</html>

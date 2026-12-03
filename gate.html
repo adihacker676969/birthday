@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HJ’s Birthday Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="gate">
+  <a class="portal-back-link" href="index.html" aria-label="Return to Anywhere Door">← Anywhere Door</a>
+  <main class="lock-card">
+    <div class="eyebrow" style="color:#f4d99a">A little birthday surprise</div>
+    <h1>HEY HJ! ✨</h1>
+    <p>Before the birthday adventure begins…<br>enter your special four-digit code.</p>
+    <div class="code-display" aria-label="Password digits"></div>
+    <div class="keypad" id="keypad" aria-label="Birthday password keypad">
+      <button type="button" data-key="1">1</button>
+      <button type="button" data-key="2">2</button>
+      <button type="button" data-key="3">3</button>
+      <button type="button" data-key="4">4</button>
+      <button type="button" data-key="5">5</button>
+      <button type="button" data-key="6">6</button>
+      <button type="button" data-key="7">7</button>
+      <button type="button" data-key="8">8</button>
+      <button type="button" data-key="9">9</button>
+      <button type="button" id="clear" aria-label="Clear password">C</button>
+      <button type="button" data-key="0">0</button>
+      <button type="button" id="back" aria-label="Delete last digit">⌫</button>
+    </div>
+    <p class="error" role="status"></p>
+    <small style="color:#fff0d9">Hint: your birthday · DDMM</small>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
